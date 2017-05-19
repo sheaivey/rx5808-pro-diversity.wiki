@@ -38,7 +38,7 @@ Flashing is super straight forward.
 1. Connect your FTDI device to your computer. The receiver should power on.
 2. Load the hex into XLoader.
 3. Select the correct COM port for your FTDI device.
-4. Select [whatever device type the nano is?] as the device.
+4. Select `Duemilanove/Nano(ATmega328)` as the device.
 5. Hit upload!
 
 XLoader should do its thing, the receiver will reboot, and the new firmware will be loaded. You can now plug the receiver back into your goggles.
