@@ -1,16 +1,16 @@
 This guide will walk you through flashing your diversity receiver using the release hexes. This is taken from the context of flashing the RealAcc clone, and needs expanded for other receivers.
 
-# Requirements
-* An FTDI breakout board, or Arduino Uno (or any with removable chip)
-* An FTDI cable, or a bunch of pin jumper leads.
-* [XLoader](http://russemotto.com/xloader/)
-* [The latest non-bootloader release hex](https://github.com/sheaivey/rx5808-pro-diversity/releases)
-
 # Quick Guide
 1. Remove your receiver from your goggles.
 2. Locate the FTDI pins on your receiver.
 3. Hook up the FTDI pins to your FTDI breakout board or similiar.
 4. Flash the non-bootloader hex using XLoader.
+
+# Requirements
+* An FTDI breakout board, or Arduino Uno (or any with removable chip)
+* An FTDI cable, or a bunch of pin jumper leads.
+* [XLoader](http://russemotto.com/xloader/)
+* [The latest non-bootloader release hex](https://github.com/sheaivey/rx5808-pro-diversity/releases)
 
 # Setting Up
 Remove your receiver from your goggles before doing anything.
