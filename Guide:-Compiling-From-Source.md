@@ -6,4 +6,4 @@
 5. Open `src/rx5808-pro-diversity/rx5808-pro-diversity.ino` in the Arduino IDE.
 6. Change `settings_*.h` to your liking.
 7. Compile.
-8. [Upload to your receiver](https://github.com/sheaivey/rx5808-pro-diversity/wiki/Guide:-Flashing-Your-Receiver). You can use the Arduino IDE rather than XLoader.
+8. [Upload to your receiver](https://github.com/sheaivey/rx5808-pro-diversity/wiki/Guide:-Flashing-Your-Receiver) via the IDE.
