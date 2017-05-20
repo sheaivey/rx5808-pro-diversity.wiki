@@ -5,7 +5,7 @@
 4. Load in your image.
 5. Select `Horizontal` for byte orientation, leave the rest at defaults.
 6. Save the output from LCD Assistant.
-7. Copy and paste the array contents (only; do not modify the definition) into `src/rx5808-pro-diversity/state_screensaver.cpp`.
+7. Copy and paste the array contents (only; do not modify the definition) from the generated file into `logo` in `src/rx5808-pro-diversity/state_screensaver.cpp`.
 8. Compile and upload.
 
 ![LCD Assistant](https://i.imgur.com/NwwsUG5.png)
